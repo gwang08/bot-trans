@@ -1,0 +1,25 @@
+# Secrets / runtime state — NEVER commit
+.env
+.env.local
+data/
+!data/.gitkeep
+logs/
+!logs/.gitkeep
+
+# Telethon stray session files
+*.session
+*.session-journal
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.Python
+
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
